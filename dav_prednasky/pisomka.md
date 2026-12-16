@@ -10,6 +10,8 @@ Dôraz je na logiku dotazu:
 
 Syntaktické drobnosti nie sú podstatné. Window functions ani rekurzia na písomke nebudú.
 
+Ukážka písomky: [ukazka_pisomky.pdf](ukazka_pisomky.pdf) (zdroj [ukazka_pisomky.tex](ukazka_pisomky.tex)).
+
 # Príklady úloh
 
 Tabuľky z cvičení:

@@ -1,0 +1,67 @@
+\documentclass{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[slovak]{babel}
+\setbeamertemplate{navigation symbols}{}
+\newcommand{\at}[1]{\textsl{#1}}
+
+\begin{document}
+
+\begin{frame}[t]
+\small
+\begin{tabular}{@{}ll@{}}
+\textbf{vevericka}(\at{id\_v}, \at{strom}) & \at{id\_v} $\to$ \at{strom}\\
+\textbf{plod}(\at{plod}, \at{kalorie}) & \at{plod} $\to$ \at{kalorie}\\
+\textbf{zasoba}(\at{id\_v}, \at{plod}, \at{pocet}) & \at{id\_v}, \at{plod} $\to$ \at{pocet}
+\end{tabular}
+
+\medskip
+Všetko NOT NULL; \at{kalorie}, \at{pocet} $> 0$.
+
+\medskip\hrule\medskip
+\textbf{A1.} Vypíšte veveričky (\at{id\_v}), ktoré majú v zásobe iba také plody,
+ktoré má v zásobe aspoň jedna veverička bývajúca na strome 'dub' (a majú aspoň jeden plod).
+
+\medskip
+\textbf{A2.} Pre každý strom vypíšte najväčšiu celkovú energetickú hodnotu zásoby (súčet \at{pocet} $\cdot$ \at{kalorie})
+jednej veveričky, ktorá na ňom býva (veverička bez zásob má 0).
+
+\medskip\hrule\medskip
+\textbf{B1.} Vypíšte veveričky (\at{id\_v}), ktoré majú v zásobe práve plody s energetickou hodnotou aspoň 80 kalórií
+(t.\,j. všetky také plody a žiadne iné).
+
+\medskip
+\textbf{B2.} Vypíšte stromy, na ktorých má veverička v priemere v zásobe ostro viac kusov plodov
+ako veverička v celom lese (veverička bez zásob má 0 kusov).
+\end{frame}
+
+\begin{frame}[t]
+\small
+\begin{tabular}{@{}ll@{}}
+\textbf{vevericka}(\at{id\_v}, \at{strom}) & \at{id\_v} $\to$ \at{strom}\\
+\textbf{plod}(\at{plod}, \at{kalorie}) & \at{plod} $\to$ \at{kalorie}\\
+\textbf{zasoba}(\at{id\_v}, \at{plod}, \at{pocet}) & \at{id\_v}, \at{plod} $\to$ \at{pocet}
+\end{tabular}
+
+\medskip
+Všetko NOT NULL; \at{kalorie}, \at{pocet} $> 0$.
+
+\medskip\hrule\medskip
+\textbf{C1.} Vypíšte veveričky (\at{id\_v}), ktoré majú v zásobe aspoň jeden plod a majú iba také plody,
+ktoré nemá v zásobe žiadna iná veverička bývajúca na tom istom strome.
+
+\medskip
+\textbf{C2.} Pre každý strom, ktorý obýva nejaká veverička, vypíšte podiel jeho veveričiek,
+ktoré majú v zásobe aspoň jeden plod.
+
+\medskip\hrule\medskip
+\textbf{D1.} Vypíšte veveričky (\at{id\_v}), ktoré majú v zásobe všetky také plody,
+ktoré majú v zásobe aspoň dve veveričky bývajúce na strome 'buk'
+(predpokladajte, že aspoň jeden taký plod existuje).
+
+\medskip
+\textbf{D2.} Pre každý strom vypíšte najmenší celkový počet kusov plodov v zásobe
+jednej veveričky, ktorá na ňom býva (predpokladajte, že každá veverička má v zásobe aspoň jeden plod).
+\end{frame}
+
+\end{document}
